@@ -1,5 +1,11 @@
 package es.cifpcarlosiii.ed1damdist.tarea4;
 
+/**
+ * Clase Principal o Main del programa en la que se nos va a mostrar por consola un array de Animales segun a la clase que llamemos
+ * @author Jose Ortega
+ * @version 1.1
+ */
+
 public class Principal {
 
     public static void main(String[] args) {
