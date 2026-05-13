@@ -1,6 +1,10 @@
-package paqAnimales;
+package es.cifpcarlosiii.ed1damdist.tarea4;
 
 public class Perro extends Mamifero {
+
+    public Perro() {
+
+    }
 
     @Override
     void dormir() {
@@ -17,11 +21,14 @@ public class Perro extends Mamifero {
 
     @Override
     void relacionar(Animal p) {
-        System.out.println("Con el perro: " + p.nombre);
+        System.out.println("Con el perro: " + p.getNombre());
     }
 
     String ToString() {
-        return this.nombre;
+        return this.getNombre();
     }
 
+    public Perro(String nombre) {
+        super(nombre);
+    }
 }
